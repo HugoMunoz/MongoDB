@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "68cc85bc09210023e4834cc7"
+  },
+  "nombre": "Celular",
+  "precio": 1200000,
+  "stock": 15
+},
+{
+  "_id": {
+    "$oid": "68cc85bc09210023e4834cc8"
+  },
+  "nombre": "Audífonos",
+  "precio": 20000,
+  "stock": 40
+},
+{
+  "_id": {
+    "$oid": "68cc85bc09210023e4834cc9"
+  },
+  "nombre": "camiseta",
+  "precio": 30000,
+  "stock": 20
+}]
